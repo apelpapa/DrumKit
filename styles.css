@@ -16,6 +16,17 @@ footer {
   font-family: sans-serif;
 }
 
+footer a {
+  color: #DBEDF3;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .w {
   background-image: url("./images/tom1.png");
 }
@@ -46,6 +57,7 @@ footer {
 
 .set {
   margin: 10% auto;
+  padding: 0 1rem;
 }
 
 .game-over {
@@ -78,4 +90,33 @@ footer {
   text-align: center;
   margin: 10px;
   background-color: white;
+  cursor: pointer;
+}
+
+.drum:focus-visible,
+footer a:focus-visible {
+  outline: 4px solid #DBEDF3;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+
+  .set {
+    margin: 12% auto;
+    padding: 0 0.5rem;
+  }
+
+  .drum {
+    width: 120px;
+    height: 120px;
+    border-width: 7px;
+    font-size: 4rem;
+  }
+
+  footer {
+    padding: 0 1rem 1.5rem;
+  }
 }

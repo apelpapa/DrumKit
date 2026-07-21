@@ -2,28 +2,31 @@
 <html lang="en" dir="ltr">
 
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A browser-based drum kit you can play with a mouse, touch, or keyboard." />
   <title>Drum Kit</title>
-  <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css?family=Arvo" rel="stylesheet">
+  <link rel="icon" type="image/png" href="./images/snare.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link href="https://fonts.googleapis.com/css?family=Arvo" rel="stylesheet" />
 </head>
 
 <body>
 
   <h1 id="title">Drum 🥁 Kit</h1>
-  <div class="set">
-    <button class="w drum">w</button>
-    <button class="a drum">a</button>
-    <button class="s drum">s</button>
-    <button class="d drum">d</button>
-    <button class="j drum">j</button>
-    <button class="k drum">k</button>
-    <button class="l drum">l</button>
+  <div class="set" role="group" aria-label="Drum controls">
+    <button type="button" class="w drum" aria-label="Tom 1, W key">w</button>
+    <button type="button" class="a drum" aria-label="Tom 2, A key">a</button>
+    <button type="button" class="s drum" aria-label="Tom 3, S key">s</button>
+    <button type="button" class="d drum" aria-label="Tom 4, D key">d</button>
+    <button type="button" class="j drum" aria-label="Snare, J key">j</button>
+    <button type="button" class="k drum" aria-label="Crash cymbal, K key">k</button>
+    <button type="button" class="l drum" aria-label="Kick drum, L key">l</button>
   </div>
 
 
   <footer>
-    <a style="color: white; text-decoration: none;" href="http://abelswebsite.com">AbelsWebsite🥁com</a>
+    <a href="https://abelswebsite.com">AbelsWebsite🥁com</a>
   </footer>
   <script src="./index.js"></script>
 </body>

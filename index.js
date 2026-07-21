@@ -10,9 +10,15 @@ for(var i = 0; i < numberOfDrumButtons; i++){
 }
 
 document.addEventListener("keydown", function(event){
-    makeSound(event.key);
-    buttonAnimation(event.key);
-})
+    var key = event.key.toLowerCase();
+
+    if ("wasdjkl".indexOf(key) === -1) {
+        return;
+    }
+
+    makeSound(key);
+    buttonAnimation(key);
+});
 
 function makeSound(key){
     switch (key) {
@@ -46,14 +52,18 @@ function makeSound(key){
             break;
     
         default:
-            console.log(key + " is pressed, idk wtf that is");
             break;
     }
 }
 
 function buttonAnimation(currentKey){
     var activeButton = document.querySelector("."+currentKey);
-    activeButton.classList.toggle("pressed");
+
+    if (!activeButton) {
+        return;
+    }
+
+    activeButton.classList.add("pressed");
     setTimeout(function(){
         activeButton.classList.remove("pressed");
     }, 100);
