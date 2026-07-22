@@ -14,14 +14,43 @@
 <body>
 
   <h1 id="title">Drum 🥁 Kit</h1>
-  <div class="set" role="group" aria-label="Drum controls">
-    <button type="button" class="w drum" aria-label="Tom 1, W key">w</button>
-    <button type="button" class="a drum" aria-label="Tom 2, A key">a</button>
-    <button type="button" class="s drum" aria-label="Tom 3, S key">s</button>
-    <button type="button" class="d drum" aria-label="Tom 4, D key">d</button>
-    <button type="button" class="j drum" aria-label="Snare, J key">j</button>
-    <button type="button" class="k drum" aria-label="Crash cymbal, K key">k</button>
-    <button type="button" class="l drum" aria-label="Kick drum, L key">l</button>
+  <p class="instructions">Melody up top, drums in the middle, bass down low.</p>
+
+  <div class="set keyboard" aria-label="QWERTY instrument keyboard">
+    <div class="keyboard-row top-row" role="group" aria-label="Melody row">
+      <button type="button" class="q drum visual-tom1" data-key="q" aria-label="C4 melody, Q key"><span class="key-letter">q</span><span class="key-sound">C4</span></button>
+      <button type="button" class="w drum visual-tom2" data-key="w" aria-label="D4 melody, W key"><span class="key-letter">w</span><span class="key-sound">D4</span></button>
+      <button type="button" class="e drum visual-tom3" data-key="e" aria-label="E4 melody, E key"><span class="key-letter">e</span><span class="key-sound">E4</span></button>
+      <button type="button" class="r drum visual-tom4" data-key="r" aria-label="F4 melody, R key"><span class="key-letter">r</span><span class="key-sound">F4</span></button>
+      <button type="button" class="t drum visual-tom1" data-key="t" aria-label="G4 melody, T key"><span class="key-letter">t</span><span class="key-sound">G4</span></button>
+      <button type="button" class="y drum visual-tom2" data-key="y" aria-label="A4 melody, Y key"><span class="key-letter">y</span><span class="key-sound">A4</span></button>
+      <button type="button" class="u drum visual-tom3" data-key="u" aria-label="B4 melody, U key"><span class="key-letter">u</span><span class="key-sound">B4</span></button>
+      <button type="button" class="i drum visual-tom4" data-key="i" aria-label="C5 melody, I key"><span class="key-letter">i</span><span class="key-sound">C5</span></button>
+      <button type="button" class="o drum visual-tom1" data-key="o" aria-label="D5 melody, O key"><span class="key-letter">o</span><span class="key-sound">D5</span></button>
+      <button type="button" class="p drum visual-tom2" data-key="p" aria-label="E5 melody, P key"><span class="key-letter">p</span><span class="key-sound">E5</span></button>
+    </div>
+
+    <div class="keyboard-row home-row" role="group" aria-label="Percussion row">
+      <button type="button" class="a drum visual-kick" data-key="a" aria-label="Kick drum, A key"><span class="key-letter">a</span><span class="key-sound">kick</span></button>
+      <button type="button" class="s drum visual-tom4" data-key="s" aria-label="Low tom, S key"><span class="key-letter">s</span><span class="key-sound">low tom</span></button>
+      <button type="button" class="d drum visual-tom3" data-key="d" aria-label="Mid-low tom, D key"><span class="key-letter">d</span><span class="key-sound">tom 3</span></button>
+      <button type="button" class="f drum visual-tom2" data-key="f" aria-label="Mid-high tom, F key"><span class="key-letter">f</span><span class="key-sound">tom 2</span></button>
+      <button type="button" class="g drum visual-tom1" data-key="g" aria-label="High tom, G key"><span class="key-letter">g</span><span class="key-sound">high tom</span></button>
+      <button type="button" class="h drum visual-snare" data-key="h" aria-label="Snare drum, H key"><span class="key-letter">h</span><span class="key-sound">snare</span></button>
+      <button type="button" class="j drum visual-snare" data-key="j" aria-label="Closed hi-hat, J key"><span class="key-letter">j</span><span class="key-sound">closed hat</span></button>
+      <button type="button" class="k drum visual-crash" data-key="k" aria-label="Open hi-hat, K key"><span class="key-letter">k</span><span class="key-sound">open hat</span></button>
+      <button type="button" class="l drum visual-crash" data-key="l" aria-label="Crash cymbal, L key"><span class="key-letter">l</span><span class="key-sound">crash</span></button>
+    </div>
+
+    <div class="keyboard-row bottom-row" role="group" aria-label="Bass row">
+      <button type="button" class="z drum visual-kick" data-key="z" aria-label="C2 bass, Z key"><span class="key-letter">z</span><span class="key-sound">C2</span></button>
+      <button type="button" class="x drum visual-tom4" data-key="x" aria-label="D2 bass, X key"><span class="key-letter">x</span><span class="key-sound">D2</span></button>
+      <button type="button" class="c drum visual-kick" data-key="c" aria-label="E2 bass, C key"><span class="key-letter">c</span><span class="key-sound">E2</span></button>
+      <button type="button" class="v drum visual-tom4" data-key="v" aria-label="F2 bass, V key"><span class="key-letter">v</span><span class="key-sound">F2</span></button>
+      <button type="button" class="b drum visual-kick" data-key="b" aria-label="G2 bass, B key"><span class="key-letter">b</span><span class="key-sound">G2</span></button>
+      <button type="button" class="n drum visual-tom4" data-key="n" aria-label="A2 bass, N key"><span class="key-letter">n</span><span class="key-sound">A2</span></button>
+      <button type="button" class="m drum visual-kick" data-key="m" aria-label="B2 bass, M key"><span class="key-letter">m</span><span class="key-sound">B2</span></button>
+    </div>
   </div>
 
 
