@@ -22,7 +22,3 @@ Click or tap any key on screen, or use the matching letter on your keyboard. The
 - CSS
 - JavaScript
 - Web Audio API
-
-## Run Locally
-
-No build step is required. Clone or download the repository, then open `index.html` in a browser.
